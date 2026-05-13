@@ -24,8 +24,8 @@ Interpretability: SHAP values to identify which sequence positions most influenc
 Evaluation: Spearman correlation between predicted and measured fitness scores across held-out variants
 
 
-Project structure
-EnzyML/
+#Project structure
+#EnzyML/
 ├── data/               # Raw and processed dataset files
 ├── notebooks/          # Exploratory analysis and model development
 ├── src/                # Core scripts (embedding generation, training, evaluation)
